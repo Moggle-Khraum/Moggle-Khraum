@@ -25,7 +25,7 @@
 
 <table>
   <tr>
-    <td align="center" valign="top" width="50%">
+    <td align="center" valign="top" width="25%">
       <br>
       <img src="https://raw.githubusercontent.com/Moggle-Khraum/NovelDR/HEAD/artifacts/novel-reader/assets/images/icon.png" height="96" alt="NovelDR icon"/>
       <h3>📚 NovelDR</h3>
@@ -33,7 +33,7 @@
       <a href="https://github.com/Moggle-Khraum/NovelDR"><img src="https://img.shields.io/badge/GitHub-Moggle--Khraum%2FNovelDR-4285F4?style=for-the-badge&logo=github&logoColor=white" alt="NovelDR repo"/></a>
       <br><br>
     </td>
-    <td align="center" valign="top" width="50%">
+    <td align="center" valign="top" width="25%">
       <br>
       <img src="https://raw.githubusercontent.com/Moggle-Khraum/Img2Font/HEAD/icon-512.png" height="96" alt="Img2Font icon"/>
       <h3>🔤 Img2Font</h3>
@@ -41,10 +41,24 @@
       <a href="https://github.com/Moggle-Khraum/Img2Font"><img src="https://img.shields.io/badge/GitHub-Moggle--Khraum%2FImg2Font-1F4FD8?style=for-the-badge&logo=github&logoColor=white" alt="Img2Font repo"/></a>
       <br><br>
     </td>
+    <td align="center" valign="top" width="25%">
+      <br>
+      <img src="https://raw.githubusercontent.com/Moggle-Khraum/NovelDR/HEAD/artifacts/novel-reader/assets/images/icon.png" height="96" alt="NovelDR icon"/>
+      <h3>🌐 NovelDR Website</h3>
+      <p>The website of the NovelDR app. It hosts the download links for NovelDR's releases.</p>
+      <a href="https://moggle.is-a-good.dev/"><img src="https://img.shields.io/badge/NovelDR-Website-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="NovelDR Website"/></a>
+      <br><br>
+    </td>
+    <td align="center" valign="top" width="25%">
+      <br>
+      <img src="https://raw.githubusercontent.com/Moggle-Khraum/XoX-Tic-Tac-Toe/HEAD/cover.png" height="96" alt="XoX Tic-Tac-Toe icon"/>
+      <h3>❌ XoX Tic-Tac-Toe</h3>
+      <p>A classic Tic-Tac-Toe (XoX) game made with Godot Engine 4.0. Also available on Itch.io, and its code is public to learn from and reuse.</p>
+      <a href="https://github.com/Moggle-Khraum/XoX-Tic-Tac-Toe"><img src="https://img.shields.io/badge/GitHub-Moggle--Khraum%2FXoX--Tic--Tac--Toe-478CBF?style=for-the-badge&logo=github&logoColor=white" alt="XoX repo"/></a>
+      <br><br>
+    </td>
   </tr>
 </table>
-
-🎓 My Capstone Project: **TOOFIA**
 
 </div>
 
@@ -55,12 +69,6 @@
 ### 🗺️ My Itch.io Page and Youtube
 
 [![My Itch.io](https://img.shields.io/badge/Itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white)](https://studioabs.itch.io/) [![Youtube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@moggsknowdawie)
-
-<br>
-
-### 🌐 NovelDR Website
-
-[![NovelDR Website](https://img.shields.io/badge/NovelDR-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://moggle.is-a-good.dev/)
 
 <br>
 
