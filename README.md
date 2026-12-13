@@ -52,6 +52,8 @@
     <td align="center" valign="top" width="25%">
       <br>
       <a href="https://github.com/Moggle-Khraum/XoX-Tic-Tac-Toe"><img src="https://raw.githubusercontent.com/Moggle-Khraum/XoX-Tic-Tac-Toe/HEAD/cover.png" height="96" alt="XoX Tic-Tac-Toe icon"/></a>
+      <br>
+      <a href="https://studioabs.itch.io/xox-tic-tac-toe"><img src="https://img.shields.io/badge/Itch.io-Play%20Game-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white" alt="Play Game"/></a>
       <h3>❌ XoX Tic-Tac-Toe</h3>
       <p>A classic Tic-Tac-Toe (XoX) game made with Godot Engine 4.0. Also available on Itch.io, and its code is public to learn from and reuse.</p>
       <a href="https://github.com/Moggle-Khraum/XoX-Tic-Tac-Toe"><img src="https://img.shields.io/badge/GitHub-Moggle--Khraum%2FXoX--Tic--Tac--Toe-478CBF?style=for-the-badge&logo=github&logoColor=white" alt="XoX repo"/></a>
@@ -59,6 +61,8 @@
     </td>
   </tr>
 </table>
+
+🎓 My Capstone Project: **TOOFIA**
 
 </div>
 
