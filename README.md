@@ -1,42 +1,71 @@
-<div id="header" align="left">
-  <img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="100"/>
-  <br>
-   <em>Hello there!</em>
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/>
-  <br>
-  <br>
+<div align="center">
+<img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="100" alt="Hello"/>
 
-  <!-- Optional animated typing effect -->
-  [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=F75C7E&center=false&vCenter=false&width=435&lines=Welcome+to+my+profile!;Check+out+my+projects!;Happy+coding!)](https://git.io/typing-svg)
-  
-  <br>
-  <b>:bearded_person: About Me:</b><br>
-  - :video_game: A Rusted Warfare Modder, NovelDR creator, and Horizon Walker Player..
-    <br>
-  - :sunglasses: Currently reading Translated Webnovels like Xianxia/Wuxia/Manga/Manhua/Manhwa/Manga
-  <br>
-  <br>
-  <b>:card_file_box: My Projects:</b>
-  <br>
-  - 📚 My Capstone Project: TOOFIA
-  <br>
-  - 📌 Android-based App: NovelDR
-  <br>
- <br>
+## Hello there! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px" alt="wave"/>
 
-  <br>
- <b>🗺️ My Itch.io Page and Youtube:</b>
-<br>
-  
-[![My Itch.io](https://img.shields.io/badge/Itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white)](https://studioabs.itch.io/) [![Youtube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@moggsknowdawie)
-<br>
-<br>
-<b>🌐 NovelDR Website:</b>
-<br>
-[![NovelDR Website](https://img.shields.io/badge/NovelDR-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://moggle.is-a-good.dev/)
-<br>
-<br>
-
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1000&color=F75C7E&center=true&vCenter=true&width=435&lines=Welcome+to+my+profile!;Check+out+my+projects!;Happy+coding!)](https://git.io/typing-svg)
 
 </div>
- 
+
+<br>
+
+<div align="center">
+
+### 🧑‍🚀 About Me
+
+🎮 A Rusted Warfare Modder, NovelDR creator, and Horizon Walker Player..
+
+😎 Currently reading Translated Webnovels like Xianxia/Wuxia/Manga/Manhua/Manhwa/Manga
+
+</div>
+
+<br>
+
+<div align="center">
+
+### 🚀 My Projects
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <br>
+      <img src="https://raw.githubusercontent.com/Moggle-Khraum/NovelDR/HEAD/artifacts/novel-reader/assets/images/icon.png" height="96" alt="NovelDR icon"/>
+      <h3>📚 NovelDR</h3>
+      <p>A free, open-source Android app for downloading webnovels from multiple sources and reading them offline. No ads, no login. Export to TXT, EPUB, PDF, DOCX and RTF.</p>
+      <a href="https://github.com/Moggle-Khraum/NovelDR"><img src="https://img.shields.io/badge/GitHub-Moggle--Khraum%2FNovelDR-4285F4?style=for-the-badge&logo=github&logoColor=white" alt="NovelDR repo"/></a>
+      <br><br>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <br>
+      <img src="https://raw.githubusercontent.com/Moggle-Khraum/Img2Font/HEAD/icon-512.png" height="96" alt="Img2Font icon"/>
+      <h3>🔤 Img2Font</h3>
+      <p>Turn a picture of letters or numbers into an installable .ttf or .woff font. Runs entirely in your browser, and your images are never uploaded.</p>
+      <a href="https://github.com/Moggle-Khraum/Img2Font"><img src="https://img.shields.io/badge/GitHub-Moggle--Khraum%2FImg2Font-1F4FD8?style=for-the-badge&logo=github&logoColor=white" alt="Img2Font repo"/></a>
+      <br><br>
+    </td>
+  </tr>
+</table>
+
+🎓 My Capstone Project: **TOOFIA**
+
+</div>
+
+<br>
+
+<div align="center">
+
+### 🗺️ My Itch.io Page and Youtube
+
+[![My Itch.io](https://img.shields.io/badge/Itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white)](https://studioabs.itch.io/) [![Youtube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@moggsknowdawie)
+
+<br>
+
+### 🌐 NovelDR Website
+
+[![NovelDR Website](https://img.shields.io/badge/NovelDR-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://moggle.is-a-good.dev/)
+
+<br>
+
+⭐ Thanks for stopping by!
+
+</div>
