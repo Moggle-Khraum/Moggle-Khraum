@@ -27,7 +27,7 @@
   <tr>
     <td align="center" valign="top" width="25%">
       <br>
-      <img src="https://raw.githubusercontent.com/Moggle-Khraum/NovelDR/HEAD/artifacts/novel-reader/assets/images/icon.png" height="96" alt="NovelDR icon"/>
+      <a href="https://github.com/Moggle-Khraum/NovelDR"><img src="https://raw.githubusercontent.com/Moggle-Khraum/NovelDR/HEAD/artifacts/novel-reader/assets/images/icon.png" height="96" alt="NovelDR icon"/></a>
       <h3>📚 NovelDR</h3>
       <p>A free, open-source Android app for downloading webnovels from multiple sources and reading them offline. No ads, no login. Export to TXT, EPUB, PDF, DOCX and RTF.</p>
       <a href="https://github.com/Moggle-Khraum/NovelDR"><img src="https://img.shields.io/badge/GitHub-Moggle--Khraum%2FNovelDR-4285F4?style=for-the-badge&logo=github&logoColor=white" alt="NovelDR repo"/></a>
@@ -35,7 +35,7 @@
     </td>
     <td align="center" valign="top" width="25%">
       <br>
-      <img src="https://raw.githubusercontent.com/Moggle-Khraum/Img2Font/HEAD/icon-512.png" height="96" alt="Img2Font icon"/>
+      <a href="https://github.com/Moggle-Khraum/Img2Font"><img src="https://raw.githubusercontent.com/Moggle-Khraum/Img2Font/HEAD/icon-512.png" height="96" alt="Img2Font icon"/></a>
       <h3>🔤 Img2Font</h3>
       <p>Turn a picture of letters or numbers into an installable .ttf or .woff font. Runs entirely in your browser, and your images are never uploaded.</p>
       <a href="https://github.com/Moggle-Khraum/Img2Font"><img src="https://img.shields.io/badge/GitHub-Moggle--Khraum%2FImg2Font-1F4FD8?style=for-the-badge&logo=github&logoColor=white" alt="Img2Font repo"/></a>
@@ -43,7 +43,7 @@
     </td>
     <td align="center" valign="top" width="25%">
       <br>
-      <img src="https://raw.githubusercontent.com/Moggle-Khraum/NovelDR/HEAD/artifacts/novel-reader/assets/images/icon.png" height="96" alt="NovelDR icon"/>
+      <a href="https://moggle.is-a-good.dev/"><img src="https://raw.githubusercontent.com/Moggle-Khraum/NovelDR/HEAD/artifacts/novel-reader/assets/images/icon.png" height="96" alt="NovelDR icon"/></a>
       <h3>🌐 NovelDR Website</h3>
       <p>The website of the NovelDR app. It hosts the download links for NovelDR's releases.</p>
       <a href="https://moggle.is-a-good.dev/"><img src="https://img.shields.io/badge/NovelDR-Website-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="NovelDR Website"/></a>
@@ -51,7 +51,7 @@
     </td>
     <td align="center" valign="top" width="25%">
       <br>
-      <img src="https://raw.githubusercontent.com/Moggle-Khraum/XoX-Tic-Tac-Toe/HEAD/cover.png" height="96" alt="XoX Tic-Tac-Toe icon"/>
+      <a href="https://github.com/Moggle-Khraum/XoX-Tic-Tac-Toe"><img src="https://raw.githubusercontent.com/Moggle-Khraum/XoX-Tic-Tac-Toe/HEAD/cover.png" height="96" alt="XoX Tic-Tac-Toe icon"/></a>
       <h3>❌ XoX Tic-Tac-Toe</h3>
       <p>A classic Tic-Tac-Toe (XoX) game made with Godot Engine 4.0. Also available on Itch.io, and its code is public to learn from and reuse.</p>
       <a href="https://github.com/Moggle-Khraum/XoX-Tic-Tac-Toe"><img src="https://img.shields.io/badge/GitHub-Moggle--Khraum%2FXoX--Tic--Tac--Toe-478CBF?style=for-the-badge&logo=github&logoColor=white" alt="XoX repo"/></a>
